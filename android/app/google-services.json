@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "935230187087",
+    "project_id": "chatwithme-aef38",
+    "storage_bucket": "chatwithme-aef38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935230187087:android:8c4520f46f705733b8ec3a",
+        "android_client_info": {
+          "package_name": "com.stanley.chatwithme_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935230187087-5mc7rpe8ea0bbir6esjd2sohuo36ao0j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNMtFOnETl2lF8DlG-fuO_TZ7FIgIodHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "935230187087-5mc7rpe8ea0bbir6esjd2sohuo36ao0j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
