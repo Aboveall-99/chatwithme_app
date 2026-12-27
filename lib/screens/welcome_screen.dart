@@ -1,9 +1,7 @@
 
 
 import 'package:flutter/material.dart';
-
-
-
+import 'package:lottie/lottie.dart';
 
 
 class WelcomeScreen extends StatefulWidget {
@@ -22,53 +20,64 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       body:
-      SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(10.0),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Hero(tag: "logo",
-                  child: Container(
-                    height: 250,
-                    child: Image.asset("images/meetme.png"),
-                  )
-              ),
-              Padding(
-                padding: const EdgeInsets.all(8.0),
-                child: Text("Welcome to ChatWithMe!",
-                style: TextStyle(
-                  fontSize: 25,
-                  fontWeight: FontWeight.w900
-                ),
-                ),
-              ),
-              Text("\n Your space to chat, laugh,\n and stay connected anywhere, anytime",
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 18
-              ),
-              ),
-              SizedBox(
-                height: 60,
-              ),
-              Row(
+      Stack(
+        children: [
+          Positioned.fill(
+              child:Lottie.asset("assets/animation/Background Full Screen-Train.json",
+                  fit: BoxFit.cover
+              )
+          ),
+          SafeArea(
+            child: Padding(
+              padding: const EdgeInsets.all(10.0),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Expanded(
-                    child: StyleButton(text: "Sign In", onPressed: (){
-                      Navigator.pushNamed(context, "/login");
-                    },),
+                  Flexible(
+                    child: Container(
+                      height: 390,
+                      child: Lottie.asset("assets/animation/walking.json",
+                          fit: BoxFit.cover
+                      )
+                    ),
                   ),
-                  Expanded(
-                    child: StyleButton(text: "Register", onPressed: (){
-                      Navigator.pushNamed(context, "/Registration");
-                    },)
+                  Padding(
+                    padding: const EdgeInsets.all(8.0),
+                    child: Text("Welcome to ChatWithMe!",
+                      style: TextStyle(
+                          fontSize: 25,
+                          fontWeight: FontWeight.w900
+                      ),
+                    ),
+                  ),
+                  Text("\n Your space to chat, laugh,\n and stay connected anywhere, anytime",
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                        fontSize: 18
+                    ),
+                  ),
+                  SizedBox(
+                    height: 60,
+                  ),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: StyleButton(text: "Sign In", onPressed: (){
+                          Navigator.pushNamed(context, "/login");
+                        },),
+                      ),
+                      Expanded(
+                          child: StyleButton(text: "Register", onPressed: (){
+                            Navigator.pushNamed(context, "/Registration");
+                          },)
+                      )
+                    ],
                   )
                 ],
-              )
-            ],
+              ),
+            ),
           ),
-        ),
+        ]
       ),
     );
   }
